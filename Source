@@ -1237,25 +1237,14 @@ local script = G2L["f"];
 	end
 	
 	------------------------------------------------
-	-- TOOL CHECK
+	-- TOOL CHECK (EQUIPPED ONLY FIX)
 	------------------------------------------------
 	local function hasTool(char, toolName)
-		local backpack = localPlayer:FindFirstChild("Backpack")
-	
 		for _, item in ipairs(char:GetChildren()) do
 			if item:IsA("Tool") and item.Name == toolName then
 				return true
 			end
 		end
-	
-		if backpack then
-			for _, item in ipairs(backpack:GetChildren()) do
-				if item:IsA("Tool") and item.Name == toolName then
-					return true
-				end
-			end
-		end
-	
 		return false
 	end
 	
@@ -1268,7 +1257,7 @@ local script = G2L["f"];
 		elseif hasTool(character, "Gun") then
 			return Color3.fromRGB(0, 0, 255)
 		else
-			return Color3.fromRGB(0, 255, 0) -- NO TOOL = GREEN
+			return Color3.fromRGB(0, 255, 0) -- no tool = green
 		end
 	end
 	
@@ -1439,38 +1428,33 @@ local script = G2L["11"];
 	local beams = {}
 	
 	------------------------------------------------
-	-- GET ROOT (R6 + R15 + RIGS)
+	-- GET ROOT
 	------------------------------------------------
 	local function getRoot(model)
 		return model:FindFirstChild("HumanoidRootPart")
 			or model:FindFirstChild("Torso")
 			or model:FindFirstChild("UpperTorso")
-			or model:FindFirstChildWhichIsA("BasePart")
 	end
 	
 	------------------------------------------------
-	-- TOOL CHECK
+	-- TOOL CHECK (CHARACTER ONLY)
 	------------------------------------------------
-	local function hasTool(char, toolName)
-		for _, item in ipairs(char:GetChildren()) do
-			if item:IsA("Tool") and item.Name == toolName then
-				return true
+	local function getColor(character)
+		if not character then
+			return Color3.fromRGB(0, 255, 0)
+		end
+	
+		for _, item in ipairs(character:GetChildren()) do
+			if item:IsA("Tool") then
+				if item.Name == "Knife" then
+					return Color3.fromRGB(255, 0, 0)
+				elseif item.Name == "Gun" then
+					return Color3.fromRGB(0, 0, 255)
+				end
 			end
 		end
-		return false
-	end
 	
-	------------------------------------------------
-	-- GET COLOR (LIVE)
-	------------------------------------------------
-	local function getColor(model)
-		if hasTool(model, "Knife") then
-			return Color3.fromRGB(255, 0, 0)
-		elseif hasTool(model, "Gun") then
-			return Color3.fromRGB(0, 0, 255)
-		else
-			return Color3.fromRGB(0, 255, 0) -- green default
-		end
+		return Color3.fromRGB(0, 255, 0)
 	end
 	
 	------------------------------------------------
@@ -1499,6 +1483,8 @@ local script = G2L["11"];
 		beam.Transparency = NumberSequence.new(0.25)
 		beam.ZOffset = 2
 	
+		beam.Color = ColorSequence.new(Color3.fromRGB(0, 255, 0))
+	
 		beam.Parent = a
 	
 		table.insert(beams, {
@@ -1510,7 +1496,7 @@ local script = G2L["11"];
 	end
 	
 	------------------------------------------------
-	-- GET TARGETS
+	-- GET TARGETS (PLAYERS ONLY FIX)
 	------------------------------------------------
 	local function getTargets()
 		local targets = {}
@@ -1518,14 +1504,6 @@ local script = G2L["11"];
 		for _, p in ipairs(Players:GetPlayers()) do
 			if p ~= localPlayer and p.Character then
 				table.insert(targets, p.Character)
-			end
-		end
-	
-		for _, obj in ipairs(workspace:GetChildren()) do
-			if obj:IsA("Model") and obj ~= localPlayer.Character then
-				if getRoot(obj) then
-					table.insert(targets, obj)
-				end
 			end
 		end
 	
@@ -1565,7 +1543,7 @@ local script = G2L["11"];
 	end
 	
 	------------------------------------------------
-	-- LIVE UPDATE LOOP
+	-- LIVE UPDATE
 	------------------------------------------------
 	RunService.RenderStepped:Connect(function()
 		if not enabled then return end
@@ -2438,7 +2416,6 @@ local script = G2L["37"];
 	local RunService = game:GetService("RunService")
 	
 	local player = Players.LocalPlayer
-	local button = script.Parent:FindFirstChildWhichIsA("TextButton")
 	
 	local running = false
 	local TARGET_NAME = "GunDrop" -- change this
@@ -2492,7 +2469,7 @@ local script = G2L["37"];
 			local target = findTargetPart()
 			if target then
 				root = getRoot()
-				root.CFrame = target.CFrame + Vector3.new(0, 3, 0)
+				root.CFrame = target.CFrame
 			end
 		end)
 	
@@ -2508,14 +2485,32 @@ local script = G2L["37"];
 	end
 	
 	------------------------------------------------
-	-- BUTTON CLICK SUPPORT
+	-- BUTTON FIX (THIS IS THE ONLY CHANGED PART)
 	------------------------------------------------
-	if button then
-		button.MouseButton1Click:Connect(startTeleportLoop)
-	end
+	task.spawn(function()
+		local playerGui = player:WaitForChild("PlayerGui")
+	
+		-- try direct parent first
+		local button = script.Parent
+	
+		-- fallback: search inside PlayerGui
+		if not button or not button:IsA("TextButton") then
+			button = playerGui:FindFirstChildWhichIsA("TextButton", true)
+		end
+	
+		if button and button:IsA("TextButton") then
+			button.Activated:Connect(function()
+				startTeleportLoop()
+			end)
+	
+			print("Button connected:", button:GetFullName())
+		else
+			warn("Teleport button not found in PlayerGui")
+		end
+	end)
 	
 	------------------------------------------------
-	-- G KEY SUPPORT
+	-- G KEY SUPPORT (UNCHANGED)
 	------------------------------------------------
 	UserInputService.InputBegan:Connect(function(input, gameProcessed)
 		if gameProcessed then return end
