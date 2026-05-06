@@ -7,7 +7,7 @@
  Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
 ]=]
 
--- Instances: 84 | Scripts: 27 | Modules: 0 | Tags: 0
+-- Instances: 86 | Scripts: 28 | Modules: 0 | Tags: 0
 local G2L = {};
 
 -- StarterGui.VynxClient MM2
@@ -148,6 +148,7 @@ G2L["c"]["BackgroundTransparency"] = 1;
 G2L["d"] = Instance.new("ScrollingFrame", G2L["2"]);
 G2L["d"]["Active"] = true;
 G2L["d"]["BorderSizePixel"] = 0;
+G2L["d"]["CanvasPosition"] = Vector2.new(0, 100);
 G2L["d"]["Name"] = [[options2]];
 G2L["d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["d"]["Size"] = UDim2.new(0, 324, 0, 471);
@@ -277,7 +278,7 @@ G2L["17"]["Size"] = UDim2.new(0, 136, 0, 23);
 G2L["17"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["17"]["Text"] = [[Teleport To]];
 G2L["17"]["Name"] = [[teleport]];
-G2L["17"]["Position"] = UDim2.new(0.07099, 0, 0.50498, 0);
+G2L["17"]["Position"] = UDim2.new(0.07407, 0, 0.53998, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.teleport.teleport
@@ -317,7 +318,7 @@ G2L["1a"]["Size"] = UDim2.new(0, 136, 0, 23);
 G2L["1a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["1a"]["Text"] = [[Fling]];
 G2L["1a"]["Name"] = [[fling]];
-G2L["1a"]["Position"] = UDim2.new(0.07099, 0, 0.35398, 0);
+G2L["1a"]["Position"] = UDim2.new(0.07099, 0, 0.39098, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.fling.fling
@@ -357,7 +358,7 @@ G2L["1d"]["Size"] = UDim2.new(0, 136, 0, 23);
 G2L["1d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["1d"]["Text"] = [[Void]];
 G2L["1d"]["Name"] = [[void]];
-G2L["1d"]["Position"] = UDim2.new(0.07099, 0, 0.38598, 0);
+G2L["1d"]["Position"] = UDim2.new(0.07099, 0, 0.42298, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.void.void
@@ -420,7 +421,7 @@ G2L["22"]["Size"] = UDim2.new(0, 200, 0, 38);
 G2L["22"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["22"]["Text"] = [[Targeted]];
 G2L["22"]["Name"] = [[labeled]];
-G2L["22"]["Position"] = UDim2.new(0.19791, 0, 0.32098, 0);
+G2L["22"]["Position"] = UDim2.new(0.19791, 0, 0.35798, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.godmode
@@ -481,7 +482,7 @@ G2L["27"]["Size"] = UDim2.new(0, 136, 0, 23);
 G2L["27"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["27"]["Text"] = [[Bring Player]];
 G2L["27"]["Name"] = [[bring]];
-G2L["27"]["Position"] = UDim2.new(0.07099, 0, 0.41798, 0);
+G2L["27"]["Position"] = UDim2.new(0.07099, 0, 0.45498, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.bring.bring
@@ -513,7 +514,7 @@ G2L["2a"]["ZIndex"] = 2;
 G2L["2a"]["BorderSizePixel"] = 0;
 G2L["2a"]["BackgroundColor3"] = Color3.fromRGB(129, 70, 255);
 G2L["2a"]["Size"] = UDim2.new(0, 105, 0, 4);
-G2L["2a"]["Position"] = UDim2.new(0.07099, 0, 0.338, 0);
+G2L["2a"]["Position"] = UDim2.new(0.07099, 0, 0.375, 0);
 G2L["2a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["2a"]["Name"] = [[Seperator]];
 
@@ -524,7 +525,7 @@ G2L["2b"]["ZIndex"] = 2;
 G2L["2b"]["BorderSizePixel"] = 0;
 G2L["2b"]["BackgroundColor3"] = Color3.fromRGB(129, 70, 255);
 G2L["2b"]["Size"] = UDim2.new(0, 105, 0, 4);
-G2L["2b"]["Position"] = UDim2.new(0.62346, 0, 0.338, 0);
+G2L["2b"]["Position"] = UDim2.new(0.62346, 0, 0.375, 0);
 G2L["2b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["2b"]["Name"] = [[Seperator]];
 
@@ -543,7 +544,7 @@ G2L["2c"]["Size"] = UDim2.new(0, 136, 0, 23);
 G2L["2c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["2c"]["Text"] = [[Spectate Player]];
 G2L["2c"]["Name"] = [[spectate]];
-G2L["2c"]["Position"] = UDim2.new(0.07099, 0, 0.44798, 0);
+G2L["2c"]["Position"] = UDim2.new(0.07099, 0, 0.48498, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.spectate.spectate
@@ -553,6 +554,7 @@ G2L["2d"]["Name"] = [[spectate]];
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.spectate.TextBox
 G2L["2e"] = Instance.new("TextBox", G2L["2c"]);
+G2L["2e"]["CursorPosition"] = -1;
 G2L["2e"]["TextStrokeTransparency"] = 0;
 G2L["2e"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["2e"]["ZIndex"] = 2;
@@ -668,7 +670,7 @@ G2L["36"]["Size"] = UDim2.new(0, 200, 0, 38);
 G2L["36"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["36"]["Text"] = [[Teleports]];
 G2L["36"]["Name"] = [[labeled2]];
-G2L["36"]["Position"] = UDim2.new(0.20409, 0, 0.47098, 0);
+G2L["36"]["Position"] = UDim2.new(0.20717, 0, 0.50598, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.Seperator
@@ -677,7 +679,7 @@ G2L["37"]["ZIndex"] = 2;
 G2L["37"]["BorderSizePixel"] = 0;
 G2L["37"]["BackgroundColor3"] = Color3.fromRGB(129, 70, 255);
 G2L["37"]["Size"] = UDim2.new(0, 105, 0, 4);
-G2L["37"]["Position"] = UDim2.new(0.07716, 0, 0.488, 0);
+G2L["37"]["Position"] = UDim2.new(0.08025, 0, 0.523, 0);
 G2L["37"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["37"]["Name"] = [[Seperator]];
 
@@ -688,7 +690,7 @@ G2L["38"]["ZIndex"] = 2;
 G2L["38"]["BorderSizePixel"] = 0;
 G2L["38"]["BackgroundColor3"] = Color3.fromRGB(129, 70, 255);
 G2L["38"]["Size"] = UDim2.new(0, 105, 0, 4);
-G2L["38"]["Position"] = UDim2.new(0.62963, 0, 0.488, 0);
+G2L["38"]["Position"] = UDim2.new(0.63272, 0, 0.523, 0);
 G2L["38"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["38"]["Name"] = [[Seperator]];
 
@@ -707,7 +709,7 @@ G2L["39"]["Size"] = UDim2.new(0, 286, 0, 23);
 G2L["39"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["39"]["Text"] = [[To Map]];
 G2L["39"]["Name"] = [[gotomap]];
-G2L["39"]["Position"] = UDim2.new(0.07099, 0, 0.53698, 0);
+G2L["39"]["Position"] = UDim2.new(0.07407, 0, 0.57198, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.gotomap.gotomap
@@ -729,7 +731,7 @@ G2L["3b"]["Size"] = UDim2.new(0, 286, 0, 23);
 G2L["3b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["3b"]["Text"] = [[To Lobby]];
 G2L["3b"]["Name"] = [[gotolobby]];
-G2L["3b"]["Position"] = UDim2.new(0.07099, 0, 0.56998, 0);
+G2L["3b"]["Position"] = UDim2.new(0.07407, 0, 0.60498, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.gotolobby.gotolobby
@@ -751,7 +753,7 @@ G2L["3d"]["Size"] = UDim2.new(0, 286, 0, 23);
 G2L["3d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["3d"]["Text"] = [[To Murderer]];
 G2L["3d"]["Name"] = [[gotomurderer]];
-G2L["3d"]["Position"] = UDim2.new(0.07099, 0, 0.60198, 0);
+G2L["3d"]["Position"] = UDim2.new(0.07407, 0, 0.63698, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.gotomurderer.gotomurd
@@ -773,7 +775,7 @@ G2L["3f"]["Size"] = UDim2.new(0, 286, 0, 23);
 G2L["3f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["3f"]["Text"] = [[To Sheriff]];
 G2L["3f"]["Name"] = [[gotosheriff]];
-G2L["3f"]["Position"] = UDim2.new(0.0679, 0, 0.63498, 0);
+G2L["3f"]["Position"] = UDim2.new(0.07099, 0, 0.66998, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.gotosheriff.gotosheriff
@@ -787,7 +789,7 @@ G2L["41"]["ZIndex"] = 2;
 G2L["41"]["BorderSizePixel"] = 0;
 G2L["41"]["BackgroundColor3"] = Color3.fromRGB(129, 70, 255);
 G2L["41"]["Size"] = UDim2.new(0, 95, 0, 4);
-G2L["41"]["Position"] = UDim2.new(0.66049, 0, 0.672, 0);
+G2L["41"]["Position"] = UDim2.new(0.66358, 0, 0.707, 0);
 G2L["41"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["41"]["Name"] = [[Seperator]];
 
@@ -807,7 +809,7 @@ G2L["42"]["Size"] = UDim2.new(0, 200, 0, 32);
 G2L["42"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["42"]["Text"] = [[Auto Farm]];
 G2L["42"]["Name"] = [[labeled3]];
-G2L["42"]["Position"] = UDim2.new(0.20409, 0, 0.65898, 0);
+G2L["42"]["Position"] = UDim2.new(0.20717, 0, 0.69398, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.Seperator
@@ -816,181 +818,203 @@ G2L["43"]["ZIndex"] = 2;
 G2L["43"]["BorderSizePixel"] = 0;
 G2L["43"]["BackgroundColor3"] = Color3.fromRGB(129, 70, 255);
 G2L["43"]["Size"] = UDim2.new(0, 95, 0, 4);
-G2L["43"]["Position"] = UDim2.new(0.07407, 0, 0.673, 0);
+G2L["43"]["Position"] = UDim2.new(0.07716, 0, 0.708, 0);
 G2L["43"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["43"]["Name"] = [[Seperator]];
 
 
--- StarterGui.VynxClient MM2.Vynx MM2 Client.Side
-G2L["44"] = Instance.new("Frame", G2L["2"]);
-G2L["44"]["ZIndex"] = 0;
+-- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.knifecircle
+G2L["44"] = Instance.new("TextButton", G2L["d"]);
+G2L["44"]["TextWrapped"] = true;
+G2L["44"]["TextStrokeTransparency"] = 0;
 G2L["44"]["BorderSizePixel"] = 0;
-G2L["44"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["44"]["Size"] = UDim2.new(0, 199, 0, 467);
-G2L["44"]["Position"] = UDim2.new(0, 0, 0.06595, 0);
+G2L["44"]["TextSize"] = 17;
+G2L["44"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["44"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["44"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["44"]["ZIndex"] = 2;
+G2L["44"]["Size"] = UDim2.new(0, 286, 0, 23);
 G2L["44"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["44"]["Name"] = [[Side]];
-G2L["44"]["BackgroundTransparency"] = 1;
+G2L["44"]["Text"] = [[Knife Circle (R)]];
+G2L["44"]["Name"] = [[knifecircle]];
+G2L["44"]["Position"] = UDim2.new(0.07099, 0, 0.33198, 0);
+
+
+-- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.knifecircle.knifecircle
+G2L["45"] = Instance.new("LocalScript", G2L["44"]);
+G2L["45"]["Name"] = [[knifecircle]];
+
+
+-- StarterGui.VynxClient MM2.Vynx MM2 Client.Side
+G2L["46"] = Instance.new("Frame", G2L["2"]);
+G2L["46"]["ZIndex"] = 0;
+G2L["46"]["BorderSizePixel"] = 0;
+G2L["46"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["46"]["Size"] = UDim2.new(0, 199, 0, 467);
+G2L["46"]["Position"] = UDim2.new(0, 0, 0.06595, 0);
+G2L["46"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["46"]["Name"] = [[Side]];
+G2L["46"]["BackgroundTransparency"] = 1;
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.serverlist
-G2L["45"] = Instance.new("TextLabel", G2L["44"]);
-G2L["45"]["TextWrapped"] = true;
-G2L["45"]["TextStrokeTransparency"] = 0;
-G2L["45"]["ZIndex"] = 2;
-G2L["45"]["BorderSizePixel"] = 0;
-G2L["45"]["TextSize"] = 17;
-G2L["45"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["45"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["45"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["45"]["Size"] = UDim2.new(0, 184, 0, 213);
-G2L["45"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["45"]["Text"] = [[Server List]];
-G2L["45"]["Name"] = [[serverlist]];
-G2L["45"]["Position"] = UDim2.new(0.03584, 0, 0.02354, 0);
+G2L["47"] = Instance.new("TextLabel", G2L["46"]);
+G2L["47"]["TextWrapped"] = true;
+G2L["47"]["TextStrokeTransparency"] = 0;
+G2L["47"]["ZIndex"] = 2;
+G2L["47"]["BorderSizePixel"] = 0;
+G2L["47"]["TextSize"] = 17;
+G2L["47"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["47"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["47"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["47"]["Size"] = UDim2.new(0, 184, 0, 213);
+G2L["47"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["47"]["Text"] = [[Server List]];
+G2L["47"]["Name"] = [[serverlist]];
+G2L["47"]["Position"] = UDim2.new(0.03584, 0, 0.02354, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.serverlist.serverlist
-G2L["46"] = Instance.new("LocalScript", G2L["45"]);
-G2L["46"]["Name"] = [[serverlist]];
+G2L["48"] = Instance.new("LocalScript", G2L["47"]);
+G2L["48"]["Name"] = [[serverlist]];
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.App
-G2L["47"] = Instance.new("TextButton", G2L["44"]);
-G2L["47"]["TextWrapped"] = true;
-G2L["47"]["TextStrokeTransparency"] = 0;
-G2L["47"]["BorderSizePixel"] = 0;
-G2L["47"]["TextSize"] = 17;
-G2L["47"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["47"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["47"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["47"]["ZIndex"] = 2;
-G2L["47"]["Size"] = UDim2.new(0, 154, 0, 23);
-G2L["47"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["47"]["Text"] = [[Discord]];
-G2L["47"]["Name"] = [[App]];
-G2L["47"]["Position"] = UDim2.new(0.10836, 0, 0.89448, 0);
+G2L["49"] = Instance.new("TextButton", G2L["46"]);
+G2L["49"]["TextWrapped"] = true;
+G2L["49"]["TextStrokeTransparency"] = 0;
+G2L["49"]["BorderSizePixel"] = 0;
+G2L["49"]["TextSize"] = 17;
+G2L["49"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["49"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["49"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["49"]["ZIndex"] = 2;
+G2L["49"]["Size"] = UDim2.new(0, 154, 0, 23);
+G2L["49"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["49"]["Text"] = [[Discord]];
+G2L["49"]["Name"] = [[App]];
+G2L["49"]["Position"] = UDim2.new(0.10836, 0, 0.89448, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.App.copy
-G2L["48"] = Instance.new("LocalScript", G2L["47"]);
-G2L["48"]["Name"] = [[copy]];
+G2L["4a"] = Instance.new("LocalScript", G2L["49"]);
+G2L["4a"]["Name"] = [[copy]];
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.Murderer
-G2L["49"] = Instance.new("ImageLabel", G2L["44"]);
-G2L["49"]["ZIndex"] = 2;
-G2L["49"]["BorderSizePixel"] = 0;
-G2L["49"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["49"]["Image"] = [[rbxasset://textures/ui/GuiImagePlaceholder.png]];
-G2L["49"]["Size"] = UDim2.new(0, 75, 0, 75);
-G2L["49"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["49"]["Name"] = [[Murderer]];
-G2L["49"]["Position"] = UDim2.new(0.03518, 0, 0.50749, 0);
+G2L["4b"] = Instance.new("ImageLabel", G2L["46"]);
+G2L["4b"]["ZIndex"] = 2;
+G2L["4b"]["BorderSizePixel"] = 0;
+G2L["4b"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["4b"]["Image"] = [[rbxasset://textures/ui/GuiImagePlaceholder.png]];
+G2L["4b"]["Size"] = UDim2.new(0, 75, 0, 75);
+G2L["4b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4b"]["Name"] = [[Murderer]];
+G2L["4b"]["Position"] = UDim2.new(0.03518, 0, 0.50749, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.Murderer.CheckMurd
-G2L["4a"] = Instance.new("LocalScript", G2L["49"]);
-G2L["4a"]["Name"] = [[CheckMurd]];
+G2L["4c"] = Instance.new("LocalScript", G2L["4b"]);
+G2L["4c"]["Name"] = [[CheckMurd]];
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.Murderer.TextLabel
-G2L["4b"] = Instance.new("TextLabel", G2L["49"]);
-G2L["4b"]["TextStrokeTransparency"] = 0;
-G2L["4b"]["ZIndex"] = 2;
-G2L["4b"]["BorderSizePixel"] = 0;
-G2L["4b"]["TextSize"] = 12;
-G2L["4b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["4b"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["4b"]["TextColor3"] = Color3.fromRGB(255, 0, 0);
-G2L["4b"]["BackgroundTransparency"] = 1;
-G2L["4b"]["Size"] = UDim2.new(0, 75, 0, 21);
-G2L["4b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["4b"]["Position"] = UDim2.new(0, 0, 1.06667, 0);
+G2L["4d"] = Instance.new("TextLabel", G2L["4b"]);
+G2L["4d"]["TextStrokeTransparency"] = 0;
+G2L["4d"]["ZIndex"] = 2;
+G2L["4d"]["BorderSizePixel"] = 0;
+G2L["4d"]["TextSize"] = 12;
+G2L["4d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["4d"]["TextColor3"] = Color3.fromRGB(255, 0, 0);
+G2L["4d"]["BackgroundTransparency"] = 1;
+G2L["4d"]["Size"] = UDim2.new(0, 75, 0, 21);
+G2L["4d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4d"]["Position"] = UDim2.new(0, 0, 1.06667, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.Murderer.TextLabel.CheckMurdName
-G2L["4c"] = Instance.new("LocalScript", G2L["4b"]);
-G2L["4c"]["Name"] = [[CheckMurdName]];
+G2L["4e"] = Instance.new("LocalScript", G2L["4d"]);
+G2L["4e"]["Name"] = [[CheckMurdName]];
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.Sheriff
-G2L["4d"] = Instance.new("ImageLabel", G2L["44"]);
-G2L["4d"]["ZIndex"] = 2;
-G2L["4d"]["BorderSizePixel"] = 0;
-G2L["4d"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["4d"]["Image"] = [[rbxasset://textures/ui/GuiImagePlaceholder.png]];
-G2L["4d"]["Size"] = UDim2.new(0, 75, 0, 75);
-G2L["4d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["4d"]["Name"] = [[Sheriff]];
-G2L["4d"]["Position"] = UDim2.new(0.58291, 0, 0.50749, 0);
+G2L["4f"] = Instance.new("ImageLabel", G2L["46"]);
+G2L["4f"]["ZIndex"] = 2;
+G2L["4f"]["BorderSizePixel"] = 0;
+G2L["4f"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["4f"]["Image"] = [[rbxasset://textures/ui/GuiImagePlaceholder.png]];
+G2L["4f"]["Size"] = UDim2.new(0, 75, 0, 75);
+G2L["4f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4f"]["Name"] = [[Sheriff]];
+G2L["4f"]["Position"] = UDim2.new(0.58291, 0, 0.50749, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.Sheriff.CheckSheriff
-G2L["4e"] = Instance.new("LocalScript", G2L["4d"]);
-G2L["4e"]["Name"] = [[CheckSheriff]];
+G2L["50"] = Instance.new("LocalScript", G2L["4f"]);
+G2L["50"]["Name"] = [[CheckSheriff]];
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.Sheriff.TextLabel
-G2L["4f"] = Instance.new("TextLabel", G2L["4d"]);
-G2L["4f"]["TextStrokeTransparency"] = 0;
-G2L["4f"]["ZIndex"] = 2;
-G2L["4f"]["BorderSizePixel"] = 0;
-G2L["4f"]["TextSize"] = 12;
-G2L["4f"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["4f"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["4f"]["TextColor3"] = Color3.fromRGB(0, 0, 255);
-G2L["4f"]["BackgroundTransparency"] = 1;
-G2L["4f"]["Size"] = UDim2.new(0, 75, 0, 21);
-G2L["4f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["4f"]["Position"] = UDim2.new(0, 0, 1.06667, 0);
+G2L["51"] = Instance.new("TextLabel", G2L["4f"]);
+G2L["51"]["TextStrokeTransparency"] = 0;
+G2L["51"]["ZIndex"] = 2;
+G2L["51"]["BorderSizePixel"] = 0;
+G2L["51"]["TextSize"] = 12;
+G2L["51"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["51"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["51"]["TextColor3"] = Color3.fromRGB(0, 0, 255);
+G2L["51"]["BackgroundTransparency"] = 1;
+G2L["51"]["Size"] = UDim2.new(0, 75, 0, 21);
+G2L["51"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["51"]["Position"] = UDim2.new(0, 0, 1.06667, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.Sheriff.TextLabel.CheckSheriffName
-G2L["50"] = Instance.new("LocalScript", G2L["4f"]);
-G2L["50"]["Name"] = [[CheckSheriffName]];
+G2L["52"] = Instance.new("LocalScript", G2L["51"]);
+G2L["52"]["Name"] = [[CheckSheriffName]];
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.weaponimage
-G2L["51"] = Instance.new("ImageLabel", G2L["44"]);
-G2L["51"]["ZIndex"] = 2;
-G2L["51"]["BorderSizePixel"] = 0;
-G2L["51"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["51"]["Image"] = [[rbxassetid://197518111]];
-G2L["51"]["Size"] = UDim2.new(0, 50, 0, 50);
-G2L["51"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["51"]["Name"] = [[weaponimage]];
-G2L["51"]["Position"] = UDim2.new(0.64322, 0, 0.72377, 0);
+G2L["53"] = Instance.new("ImageLabel", G2L["46"]);
+G2L["53"]["ZIndex"] = 2;
+G2L["53"]["BorderSizePixel"] = 0;
+G2L["53"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["53"]["Image"] = [[rbxassetid://197518111]];
+G2L["53"]["Size"] = UDim2.new(0, 50, 0, 50);
+G2L["53"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["53"]["Name"] = [[weaponimage]];
+G2L["53"]["Position"] = UDim2.new(0.64322, 0, 0.72377, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.weaponimage
-G2L["52"] = Instance.new("ImageLabel", G2L["44"]);
-G2L["52"]["ZIndex"] = 2;
-G2L["52"]["BorderSizePixel"] = 0;
-G2L["52"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["52"]["Image"] = [[rbxassetid://584555920]];
-G2L["52"]["Size"] = UDim2.new(0, 50, 0, 50);
-G2L["52"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["52"]["Name"] = [[weaponimage]];
-G2L["52"]["Position"] = UDim2.new(0.09548, 0, 0.72377, 0);
+G2L["54"] = Instance.new("ImageLabel", G2L["46"]);
+G2L["54"]["ZIndex"] = 2;
+G2L["54"]["BorderSizePixel"] = 0;
+G2L["54"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["54"]["Image"] = [[rbxassetid://584555920]];
+G2L["54"]["Size"] = UDim2.new(0, 50, 0, 50);
+G2L["54"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["54"]["Name"] = [[weaponimage]];
+G2L["54"]["Position"] = UDim2.new(0.09548, 0, 0.72377, 0);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.InputShield
-G2L["53"] = Instance.new("Frame", G2L["2"]);
-G2L["53"]["Visible"] = false;
-G2L["53"]["Active"] = true;
-G2L["53"]["ZIndex"] = 24;
-G2L["53"]["BorderSizePixel"] = 0;
-G2L["53"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
-G2L["53"]["Size"] = UDim2.new(1, 0, 1, 0);
-G2L["53"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["53"]["Name"] = [[InputShield]];
-G2L["53"]["BackgroundTransparency"] = 1;
+G2L["55"] = Instance.new("Frame", G2L["2"]);
+G2L["55"]["Visible"] = false;
+G2L["55"]["Active"] = true;
+G2L["55"]["ZIndex"] = 24;
+G2L["55"]["BorderSizePixel"] = 0;
+G2L["55"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+G2L["55"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["55"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["55"]["Name"] = [[InputShield]];
+G2L["55"]["BackgroundTransparency"] = 1;
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.UISizeConstraint
-G2L["54"] = Instance.new("UISizeConstraint", G2L["2"]);
-G2L["54"]["MaxSize"] = Vector2.new(500, 500);
+G2L["56"] = Instance.new("UISizeConstraint", G2L["2"]);
+G2L["56"]["MaxSize"] = Vector2.new(500, 500);
 
 
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.upperbar.Close.close
@@ -1145,25 +1169,30 @@ local script = G2L["f"];
 	------------------------------------------------
 	-- TOOL CHECK (EQUIPPED ONLY FIX)
 	------------------------------------------------
-	local function hasTool(char, toolName)
-		for _, item in ipairs(char:GetChildren()) do
-			if item:IsA("Tool") and item.Name == toolName then
-				return true
+	local function hasTool(player, toolName)
+		local function scan(container)
+			if not container then return false end
+			for _, item in ipairs(container:GetChildren()) do
+				if item:IsA("Tool") and item.Name == toolName then
+					return true
+				end
 			end
+			return false
 		end
-		return false
+	
+		return scan(player.Character) or scan(player:FindFirstChild("Backpack"))
 	end
 	
 	------------------------------------------------
 	-- GET COLOR (LIVE)
 	------------------------------------------------
-	local function getColor(character)
-		if hasTool(character, "Knife") then
+	local function getColor(player)
+		if hasTool(player, "Knife") then
 			return Color3.fromRGB(255, 0, 0)
-		elseif hasTool(character, "Gun") then
+		elseif hasTool(player, "Gun") then
 			return Color3.fromRGB(0, 0, 255)
 		else
-			return Color3.fromRGB(0, 255, 0) -- no tool = green
+			return Color3.fromRGB(0, 255, 0)
 		end
 	end
 	
@@ -1345,24 +1374,29 @@ local script = G2L["11"];
 	------------------------------------------------
 	-- TOOL CHECK (CHARACTER ONLY)
 	------------------------------------------------
-	local function getColor(character)
-		if not character then
-			return Color3.fromRGB(0, 255, 0)
-		end
-	
-		for _, item in ipairs(character:GetChildren()) do
-			if item:IsA("Tool") then
-				if item.Name == "Knife" then
-					return Color3.fromRGB(255, 0, 0)
-				elseif item.Name == "Gun" then
-					return Color3.fromRGB(0, 0, 255)
+	local function getColor(player)
+		local function hasTool(container, toolName)
+			if not container then return false end
+			for _, item in ipairs(container:GetChildren()) do
+				if item:IsA("Tool") and item.Name == toolName then
+					return true
 				end
 			end
+			return false
+		end
+	
+		local char = player.Character
+		local backpack = player:FindFirstChild("Backpack")
+	
+		if hasTool(char, "Knife") or hasTool(backpack, "Knife") then
+			return Color3.fromRGB(255, 0, 0)
+		elseif hasTool(char, "Gun") or hasTool(backpack, "Gun") then
+			return Color3.fromRGB(0, 0, 255)
 		end
 	
 		return Color3.fromRGB(0, 255, 0)
 	end
-	
+		
 	------------------------------------------------
 	-- CREATE BEAM
 	------------------------------------------------
@@ -2439,36 +2473,67 @@ local function C_3a()
 local script = G2L["3a"];
 	local Players = game:GetService("Players")
 	local UserInputService = game:GetService("UserInputService")
+	local RunService = game:GetService("RunService")
 	local StarterGui = game:GetService("StarterGui")
 	
 	local player = Players.LocalPlayer
 	
 	local running = false
-	local TARGET_NAME = "PlayerSpawn" -- change this
 	
 	------------------------------------------------
-	-- GET CHARACTER + ROOT
+	-- CONFIG (EDIT THESE)
 	------------------------------------------------
-	local function getChar()
-		return player.Character or player.CharacterAdded:Wait()
-	end
 	
+	local ALLOWED_MODELS = {
+		"House2",
+		"Hotel2",
+		"Hospital2",
+		"Mansion2",
+		"Research Facility",
+		"MilBase",
+		"Office3",
+		"PoliceStation",
+		"Factory",
+		"Bank2",
+	}
+	
+	local TARGET_NAMES = {
+		"Spawn",
+		"PlayerSpawn",
+	}
+	------------------------------------------------
+	-- CHARACTER / ROOT
+	------------------------------------------------
 	local function getRoot()
-		local char = getChar()
+		local char = player.Character or player.CharacterAdded:Wait()
 		return char:WaitForChild("HumanoidRootPart")
 	end
 	
 	------------------------------------------------
-	-- FIND TARGET
+	-- CHECK NAME MATCH
+	------------------------------------------------
+	local function isValidName(name)
+		for _, v in ipairs(TARGET_NAMES) do
+			if v == name then
+				return true
+			end
+		end
+		return false
+	end
+	
+	------------------------------------------------
+	-- FIND TARGET PART (FILTERED)
 	------------------------------------------------
 	local function findTargetPart()
-		local obj = workspace:FindFirstChild(TARGET_NAME, true)
-		if not obj then return nil end
+		local parentModel = workspace:FindFirstChild(PARENT_MODEL_NAME)
+		if not parentModel then return nil end
 	
-		if obj:IsA("BasePart") then
-			return obj
-		elseif obj:IsA("Model") then
-			return obj.PrimaryPart or obj:FindFirstChildWhichIsA("BasePart", true)
+		for _, obj in ipairs(parentModel:GetDescendants()) do
+			if obj:IsA("BasePart") and isValidName(obj.Name) then
+				return obj
+			elseif obj:IsA("Model") and isValidName(obj.Name) then
+				return obj.PrimaryPart or obj:FindFirstChildWhichIsA("BasePart", true)
+			end
 		end
 	
 		return nil
@@ -2488,28 +2553,34 @@ local script = G2L["3a"];
 	end
 	
 	------------------------------------------------
-	-- TELEPORT (STAY ON TOP)
+	-- FOLLOW SYSTEM
 	------------------------------------------------
-	local function teleportStay()
+	local function startFollow()
 		if running then return end
 	
 		local target = findTargetPart()
 		if not target then
-			notify("Failed teleprot", "Failed teleprot")
+			notify("Failed teleprot", "No valid object found")
 			return
 		end
 	
-		local root = getRoot()
-		if not root then return end
+		running = true
+		notify("Teleport", "Following object")
 	
-		-- height offset so you're ON TOP
-		local height = (target.Size.Y / 2) + 3
+		local conn
+		conn = RunService.RenderStepped:Connect(function()
+			local root = getRoot()
+			local t = findTargetPart()
 	
-		root.CFrame = target.CFrame + Vector3.new(0, height, 0)
+			if not root or not t then
+				conn:Disconnect()
+				running = false
+				return
+			end
 	
-		notify("Teleport", "Teleported")
-	
-		running = false
+			local height = (t.Size.Y / 2) + 3
+			root.CFrame = t.CFrame + Vector3.new(0, height, 0)
+		end)
 	end
 	
 	------------------------------------------------
@@ -2525,7 +2596,7 @@ local script = G2L["3a"];
 		end
 	
 		if button and button:IsA("TextButton") then
-			button.Activated:Connect(teleportStay)
+			button.Activated:Connect(startFollow)
 		else
 			warn("Teleport button not found in PlayerGui")
 		end
@@ -2538,7 +2609,7 @@ local script = G2L["3a"];
 		if gp then return end
 	
 		if input.KeyCode == Enum.KeyCode.G then
-			teleportStay()
+			startFollow()
 		end
 	end)
 end;
@@ -2898,9 +2969,69 @@ local script = G2L["40"];
 	end)
 end;
 task.spawn(C_40);
+-- StarterGui.VynxClient MM2.Vynx MM2 Client.options2.knifecircle.knifecircle
+local function C_45()
+local script = G2L["45"];
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	local UIS = game:GetService("UserInputService")
+	local StarterGui = game:GetService("StarterGui")
+	
+	local REMOTE_NAME = "ThrowKnife"
+	
+	local function notify(text)
+		pcall(function()
+			StarterGui:SetCore("SendNotification", {
+				Title = "Knife Circle",
+				Text = "Knifes are throwing...",
+				Duration = 2
+			})
+		end)
+	end
+	
+	local function getRemote()
+		local character = player.Character
+		if not character then return nil end
+	
+		local tool = character:FindFirstChild("Knife")
+		if not tool then return nil end
+	
+		-- exact remote name search (no guessing)
+		return tool:FindFirstChild(REMOTE_NAME, true)
+	end
+	
+	local function activate()
+		local character = player.Character
+		if not character then return end
+	
+		local root = character:FindFirstChild("HumanoidRootPart")
+		if not root then return end
+	
+		local remote = getRemote()
+		if not remote then
+			notify("Remote not found")
+			return
+		end
+	
+		remote:FireServer(root.Position)
+		notify("Activated!")
+	end
+	
+	-- button click
+	button.MouseButton1Click:Connect(activate)
+	
+	-- press R
+	UIS.InputBegan:Connect(function(input, processed)
+		if processed then return end
+		if input.KeyCode == Enum.KeyCode.R then
+			activate()
+		end
+	end)
+end;
+task.spawn(C_45);
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.serverlist.serverlist
-local function C_46()
-local script = G2L["46"];
+local function C_48()
+local script = G2L["48"];
 	local Players = game:GetService("Players")
 	local StarterGui = game:GetService("StarterGui")
 	
@@ -2962,10 +3093,10 @@ local script = G2L["46"];
 	------------------------------------------------
 	updateList()
 end;
-task.spawn(C_46);
+task.spawn(C_48);
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.App.copy
-local function C_48()
-local script = G2L["48"];
+local function C_4a()
+local script = G2L["4a"];
 	local button = script.Parent
 	local StarterGui = game:GetService("StarterGui")
 	
@@ -3004,64 +3135,64 @@ local script = G2L["48"];
 		notify("Discord", "Press Ctrl + C to copy")
 	end)
 end;
-task.spawn(C_48);
--- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.Murderer.CheckMurd
-local function C_4a()
-local script = G2L["4a"];
-	local Players = game:GetService("Players")
-	
-	local imageLabel = script.Parent
-	local TOOL_NAME = "Knife"
-	
-	local function hasKnife(player)
-		local char = player.Character
-		if char and char:FindFirstChild(TOOL_NAME) then
-			return true
-		end
-	
-		local backpack = player:FindFirstChild("Backpack")
-		if backpack and backpack:FindFirstChild(TOOL_NAME) then
-			return true
-		end
-	
-		return false
-	end
-	
-	local function setImage(player)
-		local thumb = Players:GetUserThumbnailAsync(
-			player.UserId,
-			Enum.ThumbnailType.HeadShot,
-			Enum.ThumbnailSize.Size420x420
-		)
-	
-		imageLabel.Image = thumb
-	end
-	
-	while true do
-		local foundPlayer = nil
-	
-		for _, player in ipairs(Players:GetPlayers()) do
-			if hasKnife(player) then
-				foundPlayer = player
-				break
-			end
-		end
-	
-		if foundPlayer then
-			setImage(foundPlayer)
-		else
-			imageLabel.Image = "" -- blank if nobody has it
-		end
-	
-		task.wait(0.25) -- fast live update
-	end
-end;
 task.spawn(C_4a);
--- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.Murderer.TextLabel.CheckMurdName
+-- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.Murderer.CheckMurd
 local function C_4c()
 local script = G2L["4c"];
 	local Players = game:GetService("Players")
 	
+	local imageLabel = script.Parent
+	local TOOL_NAME = "Knife"
+	
+	local function hasKnife(player)
+		local char = player.Character
+		if char and char:FindFirstChild(TOOL_NAME) then
+			return true
+		end
+	
+		local backpack = player:FindFirstChild("Backpack")
+		if backpack and backpack:FindFirstChild(TOOL_NAME) then
+			return true
+		end
+	
+		return false
+	end
+	
+	local function setImage(player)
+		local thumb = Players:GetUserThumbnailAsync(
+			player.UserId,
+			Enum.ThumbnailType.HeadShot,
+			Enum.ThumbnailSize.Size420x420
+		)
+	
+		imageLabel.Image = thumb
+	end
+	
+	while true do
+		local foundPlayer = nil
+	
+		for _, player in ipairs(Players:GetPlayers()) do
+			if hasKnife(player) then
+				foundPlayer = player
+				break
+			end
+		end
+	
+		if foundPlayer then
+			setImage(foundPlayer)
+		else
+			imageLabel.Image = "" -- blank if nobody has it
+		end
+	
+		task.wait(0.25) -- fast live update
+	end
+end;
+task.spawn(C_4c);
+-- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.Murderer.TextLabel.CheckMurdName
+local function C_4e()
+local script = G2L["4e"];
+	local Players = game:GetService("Players")
+	
 	local textLabel = script.Parent
 	local TOOL_NAME = "Knife"
 	
@@ -3098,10 +3229,10 @@ local script = G2L["4c"];
 		task.wait(0.25) -- live updates
 	end
 end;
-task.spawn(C_4c);
+task.spawn(C_4e);
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.Sheriff.CheckSheriff
-local function C_4e()
-local script = G2L["4e"];
+local function C_50()
+local script = G2L["50"];
 	local Players = game:GetService("Players")
 	
 	local imageLabel = script.Parent
@@ -3150,10 +3281,10 @@ local script = G2L["4e"];
 		task.wait(0.25) -- fast live update
 	end
 end;
-task.spawn(C_4e);
+task.spawn(C_50);
 -- StarterGui.VynxClient MM2.Vynx MM2 Client.Side.Sheriff.TextLabel.CheckSheriffName
-local function C_50()
-local script = G2L["50"];
+local function C_52()
+local script = G2L["52"];
 	local Players = game:GetService("Players")
 	
 	local textLabel = script.Parent
@@ -3192,6 +3323,6 @@ local script = G2L["50"];
 		task.wait(0.25) -- live updates
 	end
 end;
-task.spawn(C_50);
+task.spawn(C_52);
 
 return G2L["1"], require;
