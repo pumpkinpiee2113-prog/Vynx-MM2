@@ -1240,11 +1240,22 @@ local script = G2L["f"];
 	-- TOOL CHECK
 	------------------------------------------------
 	local function hasTool(char, toolName)
+		local backpack = localPlayer:FindFirstChild("Backpack")
+	
 		for _, item in ipairs(char:GetChildren()) do
 			if item:IsA("Tool") and item.Name == toolName then
 				return true
 			end
 		end
+	
+		if backpack then
+			for _, item in ipairs(backpack:GetChildren()) do
+				if item:IsA("Tool") and item.Name == toolName then
+					return true
+				end
+			end
+		end
+	
 		return false
 	end
 	
@@ -1257,7 +1268,7 @@ local script = G2L["f"];
 		elseif hasTool(character, "Gun") then
 			return Color3.fromRGB(0, 0, 255)
 		else
-			return Color3.new(1,1,1)
+			return Color3.fromRGB(0, 255, 0) -- NO TOOL = GREEN
 		end
 	end
 	
@@ -1322,7 +1333,7 @@ local script = G2L["f"];
 		billboards[player] = label
 	
 		------------------------------------------------
-		-- LIVE UPDATE (TEXT + COLOR)
+		-- LIVE UPDATE
 		------------------------------------------------
 		connections[player] = RunService.RenderStepped:Connect(function()
 			if not enabled then return end
@@ -1341,14 +1352,13 @@ local script = G2L["f"];
 				dist = math.floor((myRoot.Position - targetRoot.Position).Magnitude)
 			end
 	
-			-- UPDATE TEXT
 			label.Text = string.format("%s | Hp: %d | Dist: %d",
 				formatText(player.Name, true),
 				hp,
 				dist
 			)
 	
-			-- ✅ UPDATE COLOR LIVE
+			-- LIVE COLOR UPDATE
 			local boxObj = boxes[player]
 			if boxObj then
 				boxObj.Color3 = getColor(character)
@@ -1457,9 +1467,9 @@ local script = G2L["11"];
 		if hasTool(model, "Knife") then
 			return Color3.fromRGB(255, 0, 0)
 		elseif hasTool(model, "Gun") then
-			return Color3.fromRGB( 0, 0, 255)
+			return Color3.fromRGB(0, 0, 255)
 		else
-			return Color3.new(1,1,1)
+			return Color3.fromRGB(0, 255, 0) -- green default
 		end
 	end
 	
@@ -1493,6 +1503,8 @@ local script = G2L["11"];
 	
 		table.insert(beams, {
 			beam = beam,
+			att0 = att0,
+			att1 = att1,
 			model = model
 		})
 	end
@@ -1526,6 +1538,8 @@ local script = G2L["11"];
 	local function clear()
 		for _, v in ipairs(beams) do
 			if v.beam then v.beam:Destroy() end
+			if v.att0 then v.att0:Destroy() end
+			if v.att1 then v.att1:Destroy() end
 		end
 		beams = {}
 	end
